@@ -62,7 +62,7 @@ class Casanovo_5_Parser(DeNovoBaseParser):
             "Version": [4.0, 4.1, 4.2, 4.3],
             "bigger_scores_better": True,
             "validation_score_field": "casanovo:search_engine_score[1]",
-            "Parser": "pyiohat/parsers/ident/casanovo_5_parser.py",
+            "Parser": "pyiohat/parsers/de_novo/casanovo_5_parser.py",
         }
 
     def _read_and_clean_mztab(self, filepath):

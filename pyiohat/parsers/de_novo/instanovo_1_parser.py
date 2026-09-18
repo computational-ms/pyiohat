@@ -86,7 +86,7 @@ class Instanovo_1_Parser(DeNovoBaseParser):
             "Version": [4.0, 4.1, 4.2, 4.3],
             "bigger_scores_better": True,
             "validation_score_field": "instanovo:transformer_log_probabilities",
-            "Parser": "pyiohat/parsers/ident/instanovo_1_parser.py",
+            "Parser": "pyiohat/parsers/de_novo/instanovo_1_parser.py",
         }
 
     def parse_sequence_modifications(self):
